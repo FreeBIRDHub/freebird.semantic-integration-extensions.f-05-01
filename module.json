@@ -1,0 +1,51 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/mapping_to_cube.csv",
+      "row_selector": "CUBE_MAPPING_ID == 'M_F_05_01_REF_FINREP 3_3_0'",
+      "rows_expected": 13,
+      "rows_written": 13,
+      "semantic_type": "mapping_to_cube",
+      "sha256": "391ed12d29c3901f27010fdda3662b4a16d58b8e51c35cba60325593112086b0",
+      "source_file": "artefacts/smcubes_artefacts/mapping_to_cube.csv"
+    }
+  ],
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.non-reference-definitions.finrep",
+      "freebird.reference-definitions.shared",
+      "freebird.semantic-integrations.shared"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.non-reference-definitions.finrep": "v1.3.0",
+    "freebird.reference-definitions.shared": "v1.3.0",
+    "freebird.semantic-integrations.shared": "v1.3.0"
+  },
+  "description": "F 05.01's EBA-to-FreeBIRD mapping assignments, for the BirdBench demo.",
+  "extracted_from": {
+    "branch": "v1.0.0",
+    "commit": "58ca62d1aa182fb997054f26232c27ac997e5611",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.semantic-integrations.f-05-01"
+  },
+  "module_id": "freebird.semantic-integration-extensions.f-05-01",
+  "module_type": "semantic_integrations",
+  "notes": [
+    "The 13 mapping_to_cube rows that assign F 05.01's EBA-to-FreeBIRD mappings to its reference cube mapping M_F_05_01_REF_FINREP 3_3_0, as freebird.semantic-integrations.f-05-01 published them up to v1.0.0 (commit 58ca62d1aa182fb997054f26232c27ac997e5611). The file is byte-identical to that commit's.",
+    "freebird.semantic-integrations.f-05-01 carries the ECB content from v1.1.0: the single F_05_01_ROUTINE_COORDINATES assignment that freebird.workspace.finrep-all pins. The two sets union rather than collide: same CUBE_MAPPING_ID, disjoint IDs and MAPPING_IDs, and every MAPPING_ID here resolves in freebird.semantic-integrations.shared.",
+    "A module of its own because freebird.workspace.finrep-all pins freebird.semantic-integrations.f-05-01 and must not change. Only freebird.report-release.birdbench-demo pins this one."
+  ],
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.semantic-integration-extensions.f-05-01"
+  },
+  "smcubes_standard": "2.0",
+  "status": "release",
+  "version": "v1.3.0"
+}
